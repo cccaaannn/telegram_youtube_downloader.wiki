@@ -3,13 +3,13 @@
 --- 
 
 ## Table of contents
-- [Preliminary steps](#Preliminary-steps)
-- [Running](#Running)
-    1. [Docker](#Docker)
-    2. [Ubuntu](#Ubuntu)
-    3. [Windows](#Windows)
-- [Search command](#Search-command)
-- [Alternative ways to pass keys](#Alternative-ways-to-pass-keys)
+- [Preliminary steps](#preliminary-steps)
+- [Running](#running)
+    1. [Docker](#1-docker)
+    2. [Ubuntu](#2-ubuntu)
+    3. [Windows](#3-windows)
+- [Search command](#search-command)
+- [Alternative ways to pass keys](#alternative-ways-to-pass-keys)
 
 <br>
 
@@ -59,6 +59,7 @@ cccaaannn/telegram_youtube_downloader:latest
 ---
 
 ## 2. Ubuntu
+- Tested with `Ubuntu 24` - `Python 3.12`
 1. Install ffmpeg
 ```shell
 sudo apt update
@@ -102,9 +103,10 @@ python telegram_youtube_downloader
 ---
 
 ## 3. Windows
+- Tested with `Windows 10` - `Python 3.12`
 1. Download ffmpeg from [ffmpeg.org](https://ffmpeg.org/).
     - Add `ffmpeg` to path, or add the binary path to `telegram_youtube_downloader\configs\config.yaml`. [See configurations](https://github.com/cccaaannn/telegram_youtube_downloader/blob/master/docs/CONFIGURATIONS.md).
-2. Install latest python from [python.org](https://www.python.org/downloads/).
+2. Install python from [python.org](https://www.python.org/downloads/).
 3. Install requirements.
 ```shell
 pip install -r requirements.txt
